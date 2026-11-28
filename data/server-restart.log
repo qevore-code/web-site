@@ -1,0 +1,5 @@
+Supabase mirror: enabled
+Messenger available only at https://arkadyyyy.ddns.net (HTTP redirects to HTTPS).
+Listening on TCP ports 80 and 443.
+Persistent data directory: C:\Users\Admin\Desktop\javaskirept\data
+[supabase] mirror synced: {"profiles":8,"conversations":4,"messages":23,"polls":2,"votes":2,"blocks":0,"settings":8,"files":2}
